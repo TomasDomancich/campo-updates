@@ -1,4 +1,40 @@
 {
  "base": "https://raw.githubusercontent.com/TomasDomancich/campo-updates/main/escenas/",
- "files": []
+ "files": [
+  {
+   "p": "mediodia/provisoria_patio.jpg",
+   "h": "0513d3223431ddc4c3a4fe69a973b882a99e6f38",
+   "s": 881881
+  },
+  {
+   "p": "noche/baranda_1.jpg",
+   "h": "bd30ea364311711bcd69cdd587bc2b4cb0cf3319",
+   "s": 268797
+  },
+  {
+   "p": "noche/caminando_v3.jpg",
+   "h": "ae974edd74a1a38cf49c1ec1a449e2e9062a4469",
+   "s": 295572
+  },
+  {
+   "p": "noche/espiando_v3.jpg",
+   "h": "baf4d70b90a01bac777df4147e9f51ef2a30de69",
+   "s": 257065
+  },
+  {
+   "p": "manana/provisoria_patio.jpg",
+   "h": "0513d3223431ddc4c3a4fe69a973b882a99e6f38",
+   "s": 881881
+  },
+  {
+   "p": "tarde/provisoria_patio.jpg",
+   "h": "0513d3223431ddc4c3a4fe69a973b882a99e6f38",
+   "s": 881881
+  },
+  {
+   "p": "atardecer/provisoria_patio.jpg",
+   "h": "0513d3223431ddc4c3a4fe69a973b882a99e6f38",
+   "s": 881881
+  }
+ ]
 }
