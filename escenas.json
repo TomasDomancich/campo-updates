@@ -2,39 +2,44 @@
  "base": "https://raw.githubusercontent.com/TomasDomancich/campo-updates/main/escenas/",
  "files": [
   {
-   "p": "mediodia/provisoria_patio.jpg",
-   "h": "0513d3223431ddc4c3a4fe69a973b882a99e6f38",
-   "s": 881881
+   "p": "madrugada/patio.jpg",
+   "h": "8b09ce6c4769f2031b2a1ed2cdd67059af02f722",
+   "s": 447116
   },
   {
-   "p": "noche/baranda_1.jpg",
-   "h": "bd30ea364311711bcd69cdd587bc2b4cb0cf3319",
-   "s": 268797
+   "p": "amanecer/patio.jpg",
+   "h": "bdb46356a171554e4a2e841cd1c465bf03d904b1",
+   "s": 606958
   },
   {
-   "p": "noche/caminando_v3.jpg",
-   "h": "ae974edd74a1a38cf49c1ec1a449e2e9062a4469",
-   "s": 295572
+   "p": "manana/patio.jpg",
+   "h": "8d47c29899eafe2009b21c9e5a07a56612efc516",
+   "s": 758678
   },
   {
-   "p": "noche/espiando_v3.jpg",
-   "h": "baf4d70b90a01bac777df4147e9f51ef2a30de69",
-   "s": 257065
+   "p": "mediodia/patio.jpg",
+   "h": "44ee4009b8ffff68ff0a215d3d304264f5000dcf",
+   "s": 824312
   },
   {
-   "p": "manana/provisoria_patio.jpg",
-   "h": "0513d3223431ddc4c3a4fe69a973b882a99e6f38",
-   "s": 881881
+   "p": "tarde/patio.jpg",
+   "h": "d1e8d500629c30227426b1c9a23aa8fc73908ad5",
+   "s": 664231
   },
   {
-   "p": "tarde/provisoria_patio.jpg",
-   "h": "0513d3223431ddc4c3a4fe69a973b882a99e6f38",
-   "s": 881881
+   "p": "atardecer/patio.jpg",
+   "h": "0578254cd2c0768dca9bf696c6a0002d9993068c",
+   "s": 665740
   },
   {
-   "p": "atardecer/provisoria_patio.jpg",
-   "h": "0513d3223431ddc4c3a4fe69a973b882a99e6f38",
-   "s": 881881
+   "p": "hora_azul/patio.jpg",
+   "h": "0c5183e3e55a69a36ad75e539e8de963af2572dd",
+   "s": 567395
+  },
+  {
+   "p": "noche/patio.jpg",
+   "h": "9cce698acbad2aaf8375fc469392a89a7a17d031",
+   "s": 560171
   }
  ]
 }
