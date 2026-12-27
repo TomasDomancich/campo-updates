@@ -1,7 +1,7 @@
 {
-  "versionCode": 23235,
-  "versionName": "1.0.23235",
-  "sha256": "54d49e557069b493a4d43e7be911b4ae4c7f5f61c55ef74a971b4f3868331212",
-  "apk": "https://raw.githubusercontent.com/TomasDomancich/campo-updates/main/beta/casita.apk?v=23235",
-  "notas": ""
+  "versionCode": 23241,
+  "versionName": "1.0.23241",
+  "sha256": "c8a708e7df085a390ed86b021430d619bc136de922fb82210b3b72da08f211bf",
+  "apk": "https://raw.githubusercontent.com/TomasDomancich/campo-updates/main/beta/casita.apk?v=23241",
+  "notas": "el control desde el celular responde al instante."
 }
